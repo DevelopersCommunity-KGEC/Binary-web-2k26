@@ -160,7 +160,8 @@ Prize: $100 for the winning team`,
     {
         title: 'Requestly',
         description: `Use the Requestly API Client to build projects that demonstrate effective API testing through HTTP requests (GET, POST, etc.), handling authentication, and validating responses; submissions will be evaluated based on how efficiently teams use the API client to test endpoints, debug APIs, and structure their requests, and must include a short demo/video showing Requestly in action along with a brief write-up explaining its impact on the project. 
-        Prize: $100 for the winning team`,
+        Prizes worth $100 for the winning team
+        Cash Prize - ₹3000`,
         icon: React.createElement(FaTools, { size: 52, className: "text-green-500" }),
         totalPrice: '',
         color: '#22c55e',
