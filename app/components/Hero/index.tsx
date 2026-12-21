@@ -81,7 +81,7 @@ const Hero = ({ heroTopRef }: { heroTopRef: (node?: Element | null | undefined) 
                 <div className="mx-auto flex h-[44px] w-[312px] items-center justify-center">
                   <div
                     className="apply-button"
-                    data-hackathon-slug="binaryvthree"
+                    data-hackathon-slug="binary-v3"
                     data-button-theme="light"
                     style={{ height: '44px', width: '312px' }}
                   ></div>
