@@ -98,7 +98,7 @@ export const sponsors = [
       //   description: 'Product Partner',
       // },
       {
-        logo: '/sponsors/devfolio.png',
+        logo: '/sponsors/DEVFOLIO_LOGO.png',
         link: 'https://devfolio.co/',
         alt: 'DEVFOLIO LOGO',
         description: 'Platform Partner',
