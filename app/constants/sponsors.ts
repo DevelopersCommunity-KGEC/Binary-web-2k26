@@ -98,9 +98,9 @@ export const sponsors = [
       //   description: 'Product Partner',
       // },
       {
-        logo: 'https://res.cloudinary.com/dkxskaege/image/upload/v1772975623/image-removebg-preview_26_hunbno.png',
+        logo: '/sponsors/devfolio.png',
         link: 'https://devfolio.co/',
-        alt: 'Devfolio logo',
+        alt: 'DEVFOLIO LOGO',
         description: 'Platform Partner',
       },
       {

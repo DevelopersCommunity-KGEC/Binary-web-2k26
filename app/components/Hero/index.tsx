@@ -13,7 +13,6 @@ import { Gamepad2 } from 'lucide-react';
 import { pixelifySans } from '@/app/utils/pixelifySans.utils';
 
 // import cicada from '@public/images/cicada_trasparent.png';
-import Link from 'next/link';
 
 import TetrisBackground from '../TetrisBackground';
 
@@ -33,8 +32,10 @@ const Hero = ({ heroTopRef }: { heroTopRef: (node?: Element | null | undefined) 
     script.defer = true;
     document.body.appendChild(script);
     return () => {
-      document.body.removeChild(script);
-    }
+      if (document.body.contains(script)) {
+        document.body.removeChild(script);
+      }
+    };
   }, []);
 
   return (
@@ -75,40 +76,18 @@ const Hero = ({ heroTopRef }: { heroTopRef: (node?: Element | null | undefined) 
               </div>
             </div>
 
-            <div className="mx-auto mt-16 flex flex-col gap-8 md:mt-0 md:flex-row">
-              <div className="mt-4 flex w-full items-center justify-center md:mt-0 md:w-1/2">
-                <div className="b mx-auto flex h-10 w-64 animate-bounce items-center justify-center md:h-12.5 md:animate-none">
-                  <Link
-                    href="https://binaryvtwo.devfolio.co/"
-                    target="_blank"
-                    className="w-full h-full"
-                  >
-                    <PixelTransition
-                      firstContent={
-                        <div className={`flex justify-center items-center font-lg font-bold h-full w-full text-center text-white text-xl transform cursor-pointer overflow-hidden rounded-xl bg-opacity-50 bg-linear-to-br from-green-950/40 to-green-700/40 shadow-[0_0_15px_rgba(34,197,94,0.8)] backdrop-blur-sm backdrop-filter transition duration-300 ease-out md:h-12.5 ${pixelifySans.className}`}>
-                          Register Now!
-                        </div>
-                      }
-                      secondContent={
-                        <div className={`flex justify-center items-center font-lg font-bold h-full w-full text-center text-black text-xl transform cursor-pointer overflow-hidden rounded-xl bg-green-500 shadow-[0_0_25px_rgba(34,197,94,1)] backdrop-blur-sm backdrop-filter transition duration-300 ease-out md:h-12.5 ${pixelifySans.className}`}>
-                          Register Now!
-                        </div>
-                      }
-                      gridSize={12}
-                      pixelColor="#22c55e"
-                      animationStepDuration={0.4}
-                      className="w-full h-full rounded-xl overflow-hidden"
-                    />
-                  </Link>
-                  {/* <div
+            <div className="mx-auto mt-16 flex flex-col items-center gap-8 md:mt-0 md:flex-row">
+              <div className="mt-4 flex w-full items-center justify-center md:mt-0 md:w-auto">
+                <div className="mx-auto flex h-[44px] w-[312px] items-center justify-center">
+                  <div
                     className="apply-button"
-                    data-hackathon-slug="binaryvtwo"
-                    data-button-theme="dark"
+                    data-hackathon-slug="binaryvthree"
+                    data-button-theme="light"
                     style={{ height: '44px', width: '312px' }}
-                  ></div> */}
+                  ></div>
                 </div>
               </div>
-              <div className="flex w-full items-center justify-center md:w-1/2">
+              <div className="flex w-full items-center justify-center md:w-auto">
                 <div className={`b relative mx-auto flex h-10 w-64 items-center justify-center md:h-12.5 text-xl ${pixelifySans.className}`}>
                   <a
                     href="http://discord.gg/yKcMYeMMe8"
