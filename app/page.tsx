@@ -53,15 +53,15 @@ export default function Home() {
     <>
       <div className="min-h-screen text-white relative overflow-x-hidden">
         {/* The transition overlay always stays on top while active */}
-        <PixelTransition isActive={transitionActive} />
+        {/* <PixelTransition isActive={transitionActive} /> */}
 
-        {isLoading ? (
+        {/* {isLoading ? (
           <SpaceInvadersLoading
             onLoadingComplete={handleLoadingComplete}
             onTransitionChange={setTransitionActive}
           />
         ) : (
-          /* Wrap content in a div that handles its own entry if needed */
+          /* Wrap content in a div that handles its own entry if needed */}
           <div
             className={`transition-opacity duration-500 ${transitionActive ? "opacity-0" : "opacity-100"}`}
           >
@@ -79,7 +79,7 @@ export default function Home() {
             <Footer />
             <GlobalGameButton />
           </div>
-        )}
+        {/* )} */}
       </div>
     </>
   );
